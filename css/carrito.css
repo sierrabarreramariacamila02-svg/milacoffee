@@ -1,0 +1,154 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#3b141c;
+color:white;
+}
+
+/* NAVBAR */
+
+.header{
+background:#eee;
+padding:15px 60px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.menu{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+.menu a{
+text-decoration:none;
+color:black;
+font-size:14px;
+}
+
+/* TITULO */
+
+.titulo{
+text-align:center;
+padding:30px;
+}
+
+.titulo h1{
+font-size:32px;
+}
+
+.titulo p{
+font-size:14px;
+opacity:0.8;
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+display:flex;
+justify-content:space-between;
+padding:40px 80px;
+gap:60px;
+}
+
+/* CARRITO VACIO */
+
+.carrito-vacio{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+background:#eee;
+color:#333;
+padding:60px;
+border-radius:30px;
+text-align:center;
+width:500px;
+}
+
+.card button{
+margin-top:20px;
+background:#f3961c;
+border:none;
+padding:12px 25px;
+border-radius:25px;
+cursor:pointer;
+}
+
+/* RESUMEN */
+
+.resumen{
+background:#eee;
+color:#333;
+padding:30px;
+border-radius:25px;
+width:350px;
+}
+
+.resumen h3{
+margin-bottom:20px;
+}
+
+.precio{
+display:flex;
+justify-content:space-between;
+margin-bottom:10px;
+}
+
+.gratis{
+color:green;
+}
+
+.total{
+display:flex;
+justify-content:space-between;
+background:#f3961c;
+padding:10px;
+border-radius:20px;
+margin:15px 0;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+form input{
+padding:10px;
+border-radius:20px;
+border:1px solid #3b141c;
+}
+
+.fila{
+display:flex;
+gap:10px;
+width: 100%;
+gap: 10px;
+}
+
+.comprar{
+background:#f3961c;
+border:none;
+padding:12px;
+border-radius:25px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.info{
+margin-top:20px;
+font-size:13px;
+}

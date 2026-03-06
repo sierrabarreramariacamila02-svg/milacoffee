@@ -1,0 +1,71 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#e5e5e5;
+}
+
+/* NAVBAR */
+
+.header{
+background:#3b141c;
+padding:20px 60px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+.menu{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.menu a{
+text-decoration:none;
+color:white;
+font-size:14px;
+}
+
+/* TITULO */
+
+.galeria{
+text-align:center;
+padding:50px;
+}
+
+.galeria h1{
+font-size:40px;
+letter-spacing:3px;
+}
+
+.linea{
+width:150px;
+height:4px;
+background:#f3961c;
+margin:10px auto 40px auto;
+}
+
+/* GALERIA IMAGENES */
+
+.contenedor-galeria{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+padding:0 80px;
+}
+
+.contenedor-galeria img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:4px;
+}

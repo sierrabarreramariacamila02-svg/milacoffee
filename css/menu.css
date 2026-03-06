@@ -1,0 +1,103 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#252525;
+color:white;
+}
+
+/* NAVBAR */
+
+.header{
+background:#3b141c;
+padding:20px 60px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.menu{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.menu a{
+text-decoration:none;
+color:white;
+font-size:14px;
+}
+
+/* TITULO */
+
+.menu-section{
+text-align:center;
+padding:50px;
+}
+
+.menu-section h1{
+font-size:40px;
+letter-spacing:2px;
+}
+
+.linea{
+width:150px;
+height:4px;
+background:#f3961c;
+margin:10px auto 40px auto;
+}
+
+/* TARJETAS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+padding:20px 80px;
+}
+
+.card{
+background:#3b141c;
+padding:30px;
+border-radius:20px;
+text-align:center;
+}
+
+.card img{
+width:120px;
+margin-bottom:10px;
+}
+
+.card h3{
+margin:10px 0;
+}
+
+.card p{
+font-size:14px;
+margin-bottom:20px;
+}
+
+/* BOTONES */
+
+.botones{
+display:flex;
+justify-content:center;
+gap:10px;
+}
+
+button{
+background:#f3961c;
+border:none;
+padding:8px 18px;
+border-radius:20px;
+color:white;
+cursor:pointer;
+font-size:12px;
+}

@@ -1,0 +1,106 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#e5e5e5;
+}
+
+/* NAVBAR */
+
+.header{
+background:#3b141c;
+padding:20px 60px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+.menu{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.menu a{
+text-decoration:none;
+color:white;
+font-size:14px;
+}
+
+/* TITULO */
+
+.contacto{
+text-align:center;
+padding:50px;
+}
+
+.contacto h1{
+font-size:40px;
+letter-spacing:2px;
+}
+
+.linea{
+width:150px;
+height:4px;
+background:#f4a024;
+margin:10px auto 40px auto;
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+padding:0 80px;
+gap:80px;
+}
+
+/* INFO */
+
+.info{
+text-align:left;
+font-size:16px;
+line-height:35px;
+color:#333;
+}
+
+/* FORMULARIO */
+
+.formulario form{
+display:flex;
+flex-direction:column;
+gap:15px;
+width:350px;
+}
+
+.formulario input,
+.formulario textarea{
+padding:12px;
+border-radius:20px;
+border:1px solid #5b0f14;
+outline:none;
+}
+
+.formulario textarea{
+height:120px;
+resize:none;
+}
+
+.formulario button{
+background:#5b0f14;
+color:white;
+border:none;
+padding:12px;
+border-radius:25px;
+cursor:pointer;
+font-size:14px;
+}

@@ -1,0 +1,185 @@
+/* Configuración General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #3b141c; /* Fondo café oscuro */
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Navegación */
+.navbar {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Contenedor Principal */
+.login-container {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+}
+
+.user-icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 40px;
+}
+
+/* Formulario */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    color: #eee;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 25px;
+    border: none;
+    background-color: #d1d1d1; /* Gris claro de la imagen */
+    font-size: 1rem;
+}
+
+/* Opciones de Recordar/Olvido */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.checkbox-container input {
+    margin-right: 8px;
+    accent-color: #f3961c; /* Color naranja */
+}
+
+.forgot-password {
+    color: #f3961c;
+    text-decoration: none;
+}
+
+/* Botón Principal */
+.btn-login {
+    background-color: #f3961c;
+    color: #3b171a;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #e29222;
+}
+
+/* Separador y Redes Sociales */
+.divider {
+    margin: 25px 0;
+    font-size: 0.8rem;
+    color: #ccc;
+}
+
+.social-login {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #d1d1d1;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    width: 150px;
+    justify-content: center;
+}
+
+.social-btn img {
+    width: 18px;
+}
+
+/* Footer y registro */
+.signup-link {
+    margin-top: 30px;
+    font-size: 0.85rem;
+}
+
+.signup-link a {
+    color: #f3961c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.security-info {
+    margin-top: 50px;
+    font-size: 0.7rem;
+    color: #aaa;
+}
